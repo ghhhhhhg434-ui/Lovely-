@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رسالة لنور عيني ❤️</title>
+<style>
+:root{--pink:#ff477e;--deep:#8f123e;--cream:#fff7fa}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:#fff;background:radial-gradient(circle at 20% 20%,#ff8eaa 0,#d92e64 36%,#650d35 100%);overflow-x:hidden}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.heart{position:absolute;bottom:-50px;color:#ffb3c8;opacity:.5;animation:float linear infinite;text-shadow:0 4px 15px #6b0c35}
+@keyframes float{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:24px}
+.card{width:min(680px,100%);padding:clamp(24px,5vw,48px);border:1px solid #ffffff55;border-radius:28px;background:#ffffff18;backdrop-filter:blur(13px);box-shadow:0 20px 70px #39051f66;text-align:center}
+h1{font-size:clamp(28px,6vw,42px);margin:0 0 14px}
+p{font-size:clamp(17px,3.8vw,21px);line-height:2;margin:12px 0}
+.sub{opacity:.9;font-size:16px}
+input{width:min(320px,100%);padding:15px 18px;border:0;border-radius:14px;text-align:center;font-size:20px;outline:3px solid transparent;margin:16px 0;color:#78133b}
+input:focus{outline-color:#ffc4d5}
+button{border:0;border-radius:999px;padding:13px 28px;background:#fff;color:#a20e4a;font-size:17px;font-weight:bold;cursor:pointer;box-shadow:0 8px 20px #4c092b55;transition:.2s}
+button:hover{transform:translateY(-2px);background:#ffe5ed}
+.error{min-height:24px;color:#ffe0e9}
+.page{display:none;animation:appear .55s ease}
+.page.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.letter{background:#fff8fb;color:#74213f;border-radius:22px;padding:24px;margin:22px 0;box-shadow:inset 0 0 0 1px #f7d2df}
+.letter p{font-weight:500}
+.music{display:inline-flex;align-items:center;gap:9px;margin:8px 0 18px;background:#ffe6ee;color:#9b174b;padding:10px 16px;border-radius:99px}
+.nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+.small{font-size:13px;opacity:.8;margin-top:22px}
+@media(max-width:480px){.card{border-radius:22px}.letter{padding:17px}}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+<main>
+<section class="card">
+  <div class="music" style="display:flex;flex-direction:column;gap:8px;margin-bottom:22px">
+    <strong>🎵 أغنيتك لنور عيني</strong>
+    <audio controls loop preload="metadata" style="width:100%">
+      <source src="song.mp3" type="audio/mpeg">
+      متصفحك لا يدعم تشغيل الصوت.
+    </audio>
+    <span style="font-size:12px">اضغطي تشغيل لسماع الأغنية، وقد يمنع المتصفح التشغيل التلقائي.</span>
+  </div>
+  <div class="page active" id="login">
+    <div style="font-size:54px">💌</div>
+    <h1>عندك رسالة خاصة ❤️</h1>
+    <p>رسالة صغيرة من قلب بيحبك…</p>
+    <p class="sub">اكتبي كلمة السر عشان تفتحي المفاجأة</p>
+    <input id="password" type="password" placeholder="كلمة السر" autocomplete="off">
+    <div><button onclick="unlock()">افتحي رسالتك ❤️</button></div>
+    <div class="error" id="error"></div>
+  </div>
+
+  <div class="page" id="page2">
+    <div style="font-size:42px">❤️</div>
+    <h1>كل سنة وإنتِ طيبة يا نور عيني</h1>
+    
+    <div class="letter">
+      <p>أنا بحبك أوي يا نور عيني، وكل سنة وإنتِ طيبة.</p>
+      <p>وعارف إن إنتِ مضغوطة الأيام اللي فاتت، معلش، وحقك عليّا لو زعلتك في حاجة.</p>
+      <p>بحبك يا قلب بابا ❤️</p>
+    </div>
+    <div class="nav"><button onclick="showPage(3)">كمّلي المفاجأة 💗</button></div>
+  </div>
+
+  <div class="page" id="page3">
+    <div style="font-size:42px">💕</div>
+    <h1>عايز أقولك حاجة…</h1>
+    
+    <div class="letter">
+      <p>إنتِ ممكن تكوني مفكرة إنك بتزعلي لما تحكيلي يومك أو لما ترخمي عليّا، بس حابب أقولك إني ببقى مبسوط علشان بتشاركيني تفاصيل حياتك.</p>
+      <p>وده معناه إن إحنا بقينا واحد ❤️</p>
+    </div>
+    <div class="nav"><button onclick="showPage(4)">لسه فيه كلام ليكي 💞</button></div>
+  </div>
+
+  <div class="page" id="page4">
+    <div style="font-size:48px">🫶</div>
+    <h1>عارفة ليه بحب كلمة «بابا»؟</h1>
+    <div class="letter">
+      <p>عايزة تعرفي أنا بحب كلمة بابا ليه؟ علشان إنتِ لما تقولي «بابا» بتبقي واثقة فيّا وشايفاني مصدر الأمان.</p>
+      <p>وعلشان كده عمري ما أزعلك أو أخونك.</p>
+      <p style="font-size:24px;font-weight:bold">بحبك يا قلب بابا ❤️</p>
+    </div>
+    <div class="nav"><button onclick="showPage(2)">اقري الرسائل تاني ❤️</button></div>
+    <div class="small">اتعملت بكل الحب… مخصوص ليكي ❤️</div>
+  </div>
+</section>
+</main>
+<script>
+const heartBox=document.getElementById('hearts');
+for(let i=0;i<30;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♥','❤','♡'][i%3];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*30)+'px';h.style.animationDuration=(8+Math.random()*12)+'s';h.style.animationDelay=(-Math.random()*18)+'s';heartBox.appendChild(h)}
+function unlock(){const v=document.getElementById('password').value;if(v.toLowerCase()==='love'){showPage(2);document.getElementById('error').textContent=''}else{document.getElementById('error').textContent='الباسورد مش صح، حاولي تاني ❤️'}}
+document.getElementById('password').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+function showPage(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(n===2?'page2':n===3?'page3':'page4').classList.add('active');stopMusic()}
+let ctx=null,osc=[],gain=null,current=0;
+function stopMusic(){if(gain){try{gain.gain.setTargetAtTime(0,ctx.currentTime,.08);osc.forEach(o=>{try{o.stop(ctx.currentTime+.35)}catch(e){}})}catch(e){}osc=[];gain=null}current=0;document.querySelectorAll('.music button').forEach(b=>b.textContent='▶ تشغيل')}
+function toggleMusic(which){if(current===which){stopMusic();return}stopMusic();ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();current=which;gain=ctx.createGain();gain.gain.value=.045;gain.connect(ctx.destination);const notes=which===1?[261.63,329.63,392,329.63,293.66,349.23,392,349.23]:[293.66,349.23,440,392,349.23,329.63,293.66,261.63];notes.forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,ctx.currentTime+i*.48);g.gain.linearRampToValueAtTime(.7,ctx.currentTime+i*.48+.08);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+i*.48+.43);o.connect(g);g.connect(gain);o.start(ctx.currentTime+i*.48);o.stop(ctx.currentTime+i*.48+.45);osc.push(o)});document.getElementById('music'+which).textContent='■ إيقاف'}
+</script>
+</body>
+</html>
